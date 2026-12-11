@@ -1,0 +1,596 @@
+{
+ "date": "2026-12-11",
+ "genere": "2026-12-11T19:57:12.174Z",
+ "boosters": {
+  "me06": {
+   "valeur": 5.19,
+   "cartes": 141,
+   "avecPrix": 141
+  },
+  "me05": {
+   "valeur": 3.69,
+   "cartes": 120,
+   "avecPrix": 120
+  },
+  "me04": {
+   "valeur": 3.41,
+   "cartes": 122,
+   "avecPrix": 122
+  },
+  "me03": {
+   "valeur": 3.32,
+   "cartes": 124,
+   "avecPrix": 124
+  },
+  "me02.5": {
+   "valeur": 10.19,
+   "cartes": 295,
+   "avecPrix": 295
+  },
+  "me02": {
+   "valeur": 9.05,
+   "cartes": 130,
+   "avecPrix": 130
+  },
+  "me01": {
+   "valeur": 5.34,
+   "cartes": 188,
+   "avecPrix": 188
+  },
+  "sv10.5w": {
+   "valeur": 68.89,
+   "cartes": 173,
+   "avecPrix": 173
+  },
+  "sv10.5b": {
+   "valeur": 70.58,
+   "cartes": 172,
+   "avecPrix": 172
+  },
+  "sv10": {
+   "valeur": 4.98,
+   "cartes": 244,
+   "avecPrix": 244
+  },
+  "sv09": {
+   "valeur": 2.83,
+   "cartes": 190,
+   "avecPrix": 190
+  },
+  "sv08.5": {
+   "valeur": 4.7,
+   "cartes": 180,
+   "avecPrix": 180
+  },
+  "sv08": {
+   "valeur": 5.64,
+   "cartes": 252,
+   "avecPrix": 252
+  },
+  "sv07": {
+   "valeur": 3.01,
+   "cartes": 175,
+   "avecPrix": 175
+  },
+  "sv06.5": {
+   "valeur": 3.16,
+   "cartes": 99,
+   "avecPrix": 94
+  },
+  "sv06": {
+   "valeur": 3.79,
+   "cartes": 226,
+   "avecPrix": 226
+  },
+  "sv05": {
+   "valeur": 4.11,
+   "cartes": 218,
+   "avecPrix": 218
+  },
+  "sv04.5": {
+   "valeur": 4.88,
+   "cartes": 245,
+   "avecPrix": 245
+  },
+  "sv04": {
+   "valeur": 2.32,
+   "cartes": 266,
+   "avecPrix": 266
+  },
+  "sv03.5": {
+   "valeur": 9.47,
+   "cartes": 207,
+   "avecPrix": 207
+  },
+  "sv03": {
+   "valeur": 2.3,
+   "cartes": 230,
+   "avecPrix": 230
+  },
+  "sv02": {
+   "valeur": 3.33,
+   "cartes": 279,
+   "avecPrix": 279
+  },
+  "sv01": {
+   "valeur": 2.23,
+   "cartes": 258,
+   "avecPrix": 258
+  },
+  "swsh12.5": {
+   "valeur": 4.01,
+   "cartes": 160,
+   "avecPrix": 160
+  },
+  "swsh12": {
+   "valeur": 3.38,
+   "cartes": 215,
+   "avecPrix": 215
+  },
+  "swsh11": {
+   "valeur": 3.94,
+   "cartes": 217,
+   "avecPrix": 217
+  },
+  "swsh10.5": {
+   "valeur": 3.77,
+   "cartes": 88,
+   "avecPrix": 88
+  },
+  "swsh10": {
+   "valeur": 5.94,
+   "cartes": 216,
+   "avecPrix": 216
+  },
+  "swsh9": {
+   "valeur": 1.77,
+   "cartes": 186,
+   "avecPrix": 186
+  },
+  "swsh8": {
+   "valeur": 5.12,
+   "cartes": 284,
+   "avecPrix": 284
+  },
+  "swsh7": {
+   "valeur": 16.35,
+   "cartes": 237,
+   "avecPrix": 237
+  },
+  "swsh6": {
+   "valeur": 7.9,
+   "cartes": 233,
+   "avecPrix": 233
+  },
+  "swsh5": {
+   "valeur": 3.76,
+   "cartes": 183,
+   "avecPrix": 183
+  },
+  "swsh4.5": {
+   "valeur": 0.91,
+   "cartes": 73,
+   "avecPrix": 73
+  },
+  "swsh4": {
+   "valeur": 1.71,
+   "cartes": 203,
+   "avecPrix": 203
+  },
+  "swsh3.5": {
+   "valeur": 1.35,
+   "cartes": 80,
+   "avecPrix": 79
+  },
+  "swsh3": {
+   "valeur": 3.07,
+   "cartes": 201,
+   "avecPrix": 201
+  },
+  "swsh2": {
+   "valeur": 3.22,
+   "cartes": 209,
+   "avecPrix": 209
+  },
+  "swsh1": {
+   "valeur": 4.24,
+   "cartes": 216,
+   "avecPrix": 213
+  },
+  "sm12": {
+   "valeur": 38.54,
+   "cartes": 271,
+   "avecPrix": 261
+  },
+  "sm115": {
+   "valeur": 12.08,
+   "cartes": 69,
+   "avecPrix": 54
+  },
+  "sm11": {
+   "valeur": 15.28,
+   "cartes": 258,
+   "avecPrix": 254
+  },
+  "sm10": {
+   "valeur": 11.85,
+   "cartes": 234,
+   "avecPrix": 225
+  },
+  "sm9": {
+   "valeur": 35.37,
+   "cartes": 196,
+   "avecPrix": 185
+  },
+  "sm8": {
+   "valeur": 9.75,
+   "cartes": 236,
+   "avecPrix": 230
+  },
+  "sm7.5": {
+   "valeur": 10.59,
+   "cartes": 78,
+   "avecPrix": 75
+  },
+  "sm7": {
+   "valeur": 23.17,
+   "cartes": 183,
+   "avecPrix": 179
+  },
+  "sm6": {
+   "valeur": 9.98,
+   "cartes": 146,
+   "avecPrix": 143
+  },
+  "sm5": {
+   "valeur": 9.61,
+   "cartes": 173,
+   "avecPrix": 168
+  },
+  "sm4": {
+   "valeur": 9.29,
+   "cartes": 125,
+   "avecPrix": 124
+  },
+  "sm3.5": {
+   "valeur": 9.03,
+   "cartes": 78,
+   "avecPrix": 78
+  },
+  "sm3": {
+   "valeur": 33,
+   "cartes": 169,
+   "avecPrix": 169
+  },
+  "sm2": {
+   "valeur": 17.14,
+   "cartes": 169,
+   "avecPrix": 169
+  },
+  "sm1": {
+   "valeur": 9.31,
+   "cartes": 163,
+   "avecPrix": 163
+  },
+  "xy12": {
+   "valeur": 14.83,
+   "cartes": 113,
+   "avecPrix": 103
+  },
+  "xy11": {
+   "valeur": 4.22,
+   "cartes": 116,
+   "avecPrix": 111
+  },
+  "xy10": {
+   "valeur": 7.22,
+   "cartes": 129,
+   "avecPrix": 124
+  },
+  "g1": {
+   "valeur": 26.6,
+   "cartes": 117,
+   "avecPrix": 112
+  },
+  "xy9": {
+   "valeur": 9.21,
+   "cartes": 126,
+   "avecPrix": 122
+  },
+  "xy8": {
+   "valeur": 9.37,
+   "cartes": 165,
+   "avecPrix": 157
+  },
+  "xy7": {
+   "valeur": 12.02,
+   "cartes": 101,
+   "avecPrix": 101
+  },
+  "xy6": {
+   "valeur": 12.42,
+   "cartes": 112,
+   "avecPrix": 105
+  },
+  "dc1": {
+   "valeur": 103.78,
+   "cartes": 34,
+   "avecPrix": 34
+  },
+  "xy5": {
+   "valeur": 7.1,
+   "cartes": 164,
+   "avecPrix": 159
+  },
+  "xy4": {
+   "valeur": 15.73,
+   "cartes": 124,
+   "avecPrix": 121
+  },
+  "xy3": {
+   "valeur": 6.92,
+   "cartes": 114,
+   "avecPrix": 109
+  },
+  "xy2": {
+   "valeur": 3.56,
+   "cartes": 110,
+   "avecPrix": 104
+  },
+  "xy1": {
+   "valeur": 5.68,
+   "cartes": 146,
+   "avecPrix": 144
+  },
+  "bw10": {
+   "valeur": 27.37,
+   "cartes": 105,
+   "avecPrix": 105
+  },
+  "bw9": {
+   "valeur": 34.34,
+   "cartes": 122,
+   "avecPrix": 122
+  },
+  "bw8": {
+   "valeur": 34.54,
+   "cartes": 138,
+   "avecPrix": 138
+  },
+  "bw7": {
+   "valeur": 19.24,
+   "cartes": 153,
+   "avecPrix": 153
+  },
+  "bw6": {
+   "valeur": 34.43,
+   "cartes": 128,
+   "avecPrix": 128
+  },
+  "bw5": {
+   "valeur": 25.96,
+   "cartes": 111,
+   "avecPrix": 111
+  },
+  "bw4": {
+   "valeur": 16.99,
+   "cartes": 103,
+   "avecPrix": 103
+  },
+  "bw3": {
+   "valeur": 11.37,
+   "cartes": 102,
+   "avecPrix": 102
+  },
+  "bw2": {
+   "valeur": 4.08,
+   "cartes": 98,
+   "avecPrix": 98
+  },
+  "bw1": {
+   "valeur": 18.75,
+   "cartes": 115,
+   "avecPrix": 115
+  },
+  "col1": {
+   "valeur": 99.42,
+   "cartes": 106,
+   "avecPrix": 106
+  },
+  "hgss4": {
+   "valeur": 17.91,
+   "cartes": 103,
+   "avecPrix": 101
+  },
+  "hgss3": {
+   "valeur": 23.87,
+   "cartes": 91,
+   "avecPrix": 90
+  },
+  "hgss2": {
+   "valeur": 10.57,
+   "cartes": 96,
+   "avecPrix": 96
+  },
+  "hgss1": {
+   "valeur": 15,
+   "cartes": 124,
+   "avecPrix": 121
+  },
+  "pl3": {
+   "valeur": 44.52,
+   "cartes": 162,
+   "avecPrix": 162
+  },
+  "pl2": {
+   "valeur": 22.75,
+   "cartes": 120,
+   "avecPrix": 120
+  },
+  "pl1": {
+   "valeur": 36.29,
+   "cartes": 133,
+   "avecPrix": 132
+  },
+  "dp7": {
+   "valeur": 45.85,
+   "cartes": 106,
+   "avecPrix": 106
+  },
+  "dp6": {
+   "valeur": 17.13,
+   "cartes": 146,
+   "avecPrix": 137
+  },
+  "dp5": {
+   "valeur": 31.99,
+   "cartes": 100,
+   "avecPrix": 98
+  },
+  "dp4": {
+   "valeur": 14.01,
+   "cartes": 106,
+   "avecPrix": 102
+  },
+  "dp3": {
+   "valeur": 14.83,
+   "cartes": 132,
+   "avecPrix": 125
+  },
+  "dp2": {
+   "valeur": 15.73,
+   "cartes": 124,
+   "avecPrix": 119
+  },
+  "dp1": {
+   "valeur": 11.31,
+   "cartes": 130,
+   "avecPrix": 126
+  },
+  "ex16": {
+   "valeur": 29.47,
+   "cartes": 108,
+   "avecPrix": 105
+  },
+  "ex15": {
+   "valeur": 51.21,
+   "cartes": 101,
+   "avecPrix": 96
+  },
+  "ex14": {
+   "valeur": 51.15,
+   "cartes": 100,
+   "avecPrix": 98
+  },
+  "ex13": {
+   "valeur": 62.52,
+   "cartes": 111,
+   "avecPrix": 109
+  },
+  "ex12": {
+   "valeur": 48.53,
+   "cartes": 93,
+   "avecPrix": 90
+  },
+  "ex11": {
+   "valeur": 92.16,
+   "cartes": 114,
+   "avecPrix": 111
+  },
+  "ex10": {
+   "valeur": 96.83,
+   "cartes": 117,
+   "avecPrix": 114
+  },
+  "ex9": {
+   "valeur": 64.26,
+   "cartes": 107,
+   "avecPrix": 107
+  },
+  "ex8": {
+   "valeur": 53.96,
+   "cartes": 108,
+   "avecPrix": 106
+  },
+  "ex6": {
+   "valeur": 105.24,
+   "cartes": 116,
+   "avecPrix": 116
+  },
+  "ex5": {
+   "valeur": 64.98,
+   "cartes": 102,
+   "avecPrix": 102
+  },
+  "ex4": {
+   "valeur": 67.8,
+   "cartes": 97,
+   "avecPrix": 97
+  },
+  "ex3": {
+   "valeur": 98.91,
+   "cartes": 100,
+   "avecPrix": 100
+  },
+  "ex2": {
+   "valeur": 52.41,
+   "cartes": 100,
+   "avecPrix": 100
+  },
+  "ex1": {
+   "valeur": 42.04,
+   "cartes": 109,
+   "avecPrix": 109
+  },
+  "ecard2": {
+   "valeur": 200.67,
+   "cartes": 186,
+   "avecPrix": 186
+  },
+  "ecard1": {
+   "valeur": 229.45,
+   "cartes": 165,
+   "avecPrix": 165
+  },
+  "neo4": {
+   "valeur": 209.04,
+   "cartes": 113,
+   "avecPrix": 112
+  },
+  "neo3": {
+   "valeur": 124.21,
+   "cartes": 66,
+   "avecPrix": 66
+  },
+  "neo2": {
+   "valeur": 108.25,
+   "cartes": 75,
+   "avecPrix": 75
+  },
+  "neo1": {
+   "valeur": 48.74,
+   "cartes": 111,
+   "avecPrix": 111
+  },
+  "base5": {
+   "valeur": 71.11,
+   "cartes": 83,
+   "avecPrix": 83
+  },
+  "base3": {
+   "valeur": 42.92,
+   "cartes": 62,
+   "avecPrix": 62
+  },
+  "base2": {
+   "valeur": 29.64,
+   "cartes": 64,
+   "avecPrix": 64
+  },
+  "base1": {
+   "valeur": 58.34,
+   "cartes": 102,
+   "avecPrix": 102
+  }
+ }
+}
